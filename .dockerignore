@@ -1,0 +1,10 @@
+**/.git
+**/.gitignore
+**/.env
+**/node_modules
+**/dist
+**/.next
+**/.vscode
+**/__pycache__
+**/venv
+**/env
